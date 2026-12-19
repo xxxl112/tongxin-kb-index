@@ -7,12 +7,12 @@
 ## 安装（一条命令，macOS）
 
 ```bash
-python3 -c "import urllib.request,zipfile,io,os;d=os.path.expanduser('~/Library/Application Support/Doubao/Default/.doubao/agent_mode/workspace/.user_skills/tongxin-kb-index');os.makedirs(d,exist_ok=True);zipfile.ZipFile(io.BytesIO(urllib.request.urlopen('https://cdn.jsdelivr.net/gh/xxxl112/tongxin-kb-index@main/tongxin-kb-index.skill',timeout=180).read())).extractall(d);print('已安装到',d)"
+python3 -c "import urllib.request,zipfile,io,os;d=os.path.expanduser('~/Library/Application Support/Doubao/Default/.doubao/agent_mode/workspace/.user_skills/tongxin-kb-index');os.makedirs(d,exist_ok=True);zipfile.ZipFile(io.BytesIO(urllib.request.urlopen('https://cdn.jsdelivr.net/gh/xxxl112/tongxin-kb-index@v1.0.1/tongxin-kb-index.skill',timeout=180).read())).extractall(d);print('已安装到',d)"
 ```
 
 装完重启豆包(或新开一个对话)即可使用。也可以直接把 `tongxin-kb-index.skill` 下载下来,在 QwenWork 里导入安装。
 
-- 压缩包直链:`https://cdn.jsdelivr.net/gh/xxxl112/tongxin-kb-index@main/tongxin-kb-index.skill`
+- 压缩包直链:`https://cdn.jsdelivr.net/gh/xxxl112/tongxin-kb-index@v1.0.1/tongxin-kb-index.skill`
 - 仓库克隆:`git clone https://github.com/xxxl112/tongxin-kb-index.git`
 
 ## 内容
