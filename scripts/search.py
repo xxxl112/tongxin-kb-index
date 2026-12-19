@@ -6,7 +6,14 @@
 """
 import sqlite3, os, sys, re, argparse
 
-DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "同心共育_全文检索库.db")
+_HERE = os.path.dirname(os.path.abspath(__file__))
+_CANDS = [
+    os.path.join(_HERE, "同心共育_全文检索库.db"),
+    os.path.join(_HERE, "..", "data", "同心共育_全文检索库.db"),
+    os.path.join(os.getcwd(), "data", "同心共育_全文检索库.db"),
+]
+DB = next((p for p in _CANDS if os.path.exists(p)), _CANDS[1])
+DB = os.path.normpath(DB)
 
 def snippet(text, kws, width=70):
     pos = []
